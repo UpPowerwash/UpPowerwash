@@ -4,7 +4,7 @@ Single-page static marketing site for "Under Pressure Powerwash" (pressure washi
 
 ## Stack
 - Plain static HTML/CSS/JS — no framework, no build step, no package.json
-- `index.html` (main page), `privacy.html` (privacy policy), `voorwaarden.html` (gebruiksvoorwaarden for the site and the social-media links; required by the TikTok developer app — no sales terms/prices there, those belong in the offerte)
+- `index.html` (main page), `privacy.html` (privacy policy), `voorwaarden.html` (gebruiksvoorwaarden for the site and the social-media links; required by the TikTok developer app — no sales terms/prices there, those are in `algemene-voorwaarden.html`), `algemene-voorwaarden.html` (the verkoopsvoorwaarden of the BV, copied literally from Noah's PDF, versie 1 november 2026; the PDF is `assets/algemene-voorwaarden.pdf`; for a new version replace both the HTML and the PDF, and bump the version line and sitemap lastmod). Linked from the footer of all pages (except 404) and from a fine-print line above the submit button of the price-request forms
 - Service pages for local SEO: `oprit-reinigen.html`, `terras-reinigen.html`, `gevel-reinigen.html` (see "Service pages" below)
 - `css/styles.css`, `js/main.js`
 - `assets/` — logo, favicon, mascot cutouts (`mascotte-*.png`, transparent background), before/after photos (`project-voor-na-1.jpg` oprit, `project-voor-na-2.jpg` terras — 900x1125 split image, VOOR/NA labels)
